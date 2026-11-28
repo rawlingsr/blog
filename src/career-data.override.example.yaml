@@ -4,7 +4,8 @@
 #   - Objects (maps) merge key by key, recursively.
 #   - Scalars and arrays (e.g. companies, skills) REPLACE the base value entirely.
 #   - Setting a key to null replaces the base value with null (treated as missing).
-target_position: Some Other Position
+# Per-application variant, e.g. for SDET / test-automation roles:
+target_position: Software Engineer in Test
 contact_info:
   phone: 555-555-5555
   email: you@example.com
