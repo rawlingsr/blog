@@ -8,8 +8,9 @@ export { deepMerge, getCompanies, getContactInfo, getSchools, getSkills } from "
 export type {
   Company,
   ContactInfo,
-  DatesWorked,
+  DateRange,
   Position,
+  Project,
   School,
   Skill,
 } from "yaml-to-resume";

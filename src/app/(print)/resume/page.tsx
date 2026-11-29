@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Markdown from "react-markdown";
-import { Resume, ResumeHeader } from "yaml-to-resume/react";
+import { CoverLetter, Resume, ResumeHeader } from "yaml-to-resume/react";
 import { fontAwesomeContactIcon } from "@/components/contact";
 import { getResume } from "@/utils/career-data";
 import { getCoverLetter } from "@/utils/cover-letter";
@@ -18,13 +18,30 @@ export async function generateMetadata(): Promise<Metadata> {
 export default async function ResumePage() {
   const [resume, coverLetter] = await Promise.all([getResume(), getCoverLetter()]);
 
-  const header = (
+  const logo = <Image src="/icon.png" alt="RR Icon" width="64" height="64" className="icon" />;
+
+  // The letter and the resume each get their own header, so they can look different later.
+  // For now the letter's matches the resume's, except the name isn't a link.
+  const letterHeader = (
     <div className="container">
       <ResumeHeader
         name={resume.name}
         target_position={resume.target_position}
         contact_info={resume.contact_info}
-        logo={<Image src="/icon.png" alt="RR Icon" width="64" height="64" className="icon" />}
+        logo={logo}
+        homeHref={null}
+        renderIcon={fontAwesomeContactIcon(1)}
+      />
+    </div>
+  );
+
+  const resumeHeader = (
+    <div className="container">
+      <ResumeHeader
+        name={resume.name}
+        target_position={resume.target_position}
+        contact_info={resume.contact_info}
+        logo={logo}
         renderIcon={fontAwesomeContactIcon(1)}
       />
     </div>
@@ -33,14 +50,13 @@ export default async function ResumePage() {
   return (
     <>
       {coverLetter && (
-        <section className="cover-letter">
-          {header}
+        <CoverLetter header={letterHeader}>
           <div className="container content">
             <Markdown>{coverLetter}</Markdown>
           </div>
-        </section>
+        </CoverLetter>
       )}
-      {header}
+      {resumeHeader}
       <main>
         <div className="container content">
           <Resume

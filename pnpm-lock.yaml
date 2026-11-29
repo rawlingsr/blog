@@ -56,8 +56,8 @@ importers:
         specifier: ^2.9.1
         version: 2.9.1
       yaml-to-resume:
-        specifier: github:rawlingsr/yaml-to-resume#700e0e626a8c0651403cafd5ce169130c227ef80
-        version: https://codeload.github.com/rawlingsr/yaml-to-resume/tar.gz/700e0e626a8c0651403cafd5ce169130c227ef80(react@19.3.1)
+        specifier: github:rawlingsr/yaml-to-resume#semver:^0.3.0
+        version: https://codeload.github.com/rawlingsr/yaml-to-resume/tar.gz/b3f4a7a71be6b4b89b06e04fd86be65ce3733b47(react@19.3.1)
     devDependencies:
       '@types/node':
         specifier: ^20.19.43
@@ -2550,9 +2550,9 @@ packages:
   yallist@3.1.1:
     resolution: {integrity: sha512-a4UGQaWPH59mOXUYnAG2ewncQS4i4F43Tv3JoAM+s2VDAmS9NsK8GpDMLrCHPksFT7h3K6TOoUNn2pb7RoXx4g==}
 
-  yaml-to-resume@https://codeload.github.com/rawlingsr/yaml-to-resume/tar.gz/700e0e626a8c0651403cafd5ce169130c227ef80:
-    resolution: {tarball: https://codeload.github.com/rawlingsr/yaml-to-resume/tar.gz/700e0e626a8c0651403cafd5ce169130c227ef80}
-    version: 0.2.0
+  yaml-to-resume@https://codeload.github.com/rawlingsr/yaml-to-resume/tar.gz/b3f4a7a71be6b4b89b06e04fd86be65ce3733b47:
+    resolution: {tarball: https://codeload.github.com/rawlingsr/yaml-to-resume/tar.gz/b3f4a7a71be6b4b89b06e04fd86be65ce3733b47}
+    version: 0.3.0
     engines: {node: '>=22'}
     peerDependencies:
       react: '>=18'
@@ -5549,7 +5549,7 @@ snapshots:
 
   yallist@3.1.1: {}
 
-  yaml-to-resume@https://codeload.github.com/rawlingsr/yaml-to-resume/tar.gz/700e0e626a8c0651403cafd5ce169130c227ef80(react@19.3.1):
+  yaml-to-resume@https://codeload.github.com/rawlingsr/yaml-to-resume/tar.gz/b3f4a7a71be6b4b89b06e04fd86be65ce3733b47(react@19.3.1):
     dependencies:
       yaml: 2.9.1
     optionalDependencies:

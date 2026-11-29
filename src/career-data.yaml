@@ -1,11 +1,11 @@
 name: Ryan Rawlings
 target_position: Software Developer
 summary:
-  Software professional with 11+ years in the industry, including 7+ years at a company building software for
+  Software professional with 11+ years, including 7+ years building software for
   FDA-regulated industries. Experience spans front-end development in React and Angular, test automation in Ruby and
-  Selenium, and six years as the primary, and sometimes backup, owner of weekly patch releases across five
-  supported release branches.
-  Finishing a B.S. in Computer Science at WGU and looking for a Software Developer role building reliable,
+  Selenium, and 6 years as the primary owner of weekly patch releases across 5
+  release branches.
+  Pursuing a B.S. in Computer Science at WGU and looking for a Software Developer role building reliable,
   well-tested applications.
 schools:
   - name: Western Governors University
@@ -25,14 +25,17 @@ skills:
       - Node.js
       - Java
       - Python
+      - Bash
       - Ruby
-      - ColdFusion
+      # - ColdFusion  # legacy-stack roles only (uncomment to use)
       - SQL
-      - Rust
+      # - Rust  # only if you can discuss it in an interview (uncomment to use)
   - name: Tools & Platforms
     keywords:
       - Git
       - Jenkins
+      - Gradle
+      - Docker
       - Selenium WebDriver
       - PostgreSQL
       - Postman
@@ -75,27 +78,36 @@ companies:
             resumes from YAML, and used it for my personal site (Next.js, Vitest).
   - name: MasterControl Inc.
     dates_worked: [2016-06, 2023-11]
-    description: Builds quality-management software for highly regulated industries like pharmaceutical companies and medical device manufacturers.
+    description: Builds quality-management software for highly regulated industries like pharmaceutical
+      companies and medical device manufacturers. Engineers with development and QA titles alike wrote
+      production code and automated tests.
     location: Salt Lake City, UT
     website: https://www.mastercontrol.com/
     positions:
       - title: Software Quality Engineer II
         dates_worked: [2021-03, 2023-11]
         achievements:
-          - When a change to how Google distributes ChromeDriver made every UI test fail for 16+ automation
-            engineers on 8+ teams, fixed the test framework mid-sprint. By the time the department was
-            discussing the outage, the fix was merged and teams only needed to pull it.
+          - When a change to how Google distributes ChromeDriver broke the main product's UI tests for
+            automation engineers across several teams, fixed the test framework mid-sprint. By the time the
+            department was discussing the outage, the fix was merged and teams only needed to pull it.
           - Resolved security-scan findings in the React front end by upgrading dozens of badly outdated npm
             dependencies and fixing everything the upgrades broke. Converted class components to function
             components with hooks and helped plan the path to fully current versions; pages loaded noticeably faster.
-          - Shipped production bug fixes and features in React components, covered by automated Selenium tests.
+          - Took the lead, working with two junior software engineers, on bug fixes and features in the
+            product's React components, including the user picker and the route builder, covered by
+            automated Selenium tests.
           - Mentored 4+ junior software and quality engineers, which sped up their onboarding, and
             pair-programmed with offshore contractors joining the team.
       - title: Software Engineer II
         dates_worked: [2019-01, 2021-03]
         achievements:
-          - Extended the company's internal Ruby Selenium wrapper to support more browsers, and added configurable
-            browser executables so testers could run against Chromium builds matched to specific Chrome versions.
+          - On a team that triaged urgent customer issues escalated by tech support, found workarounds to get
+            customers unstuck, then reproduced, debugged, and fixed the defects and merged the fixes into every
+            affected branch.
+          - Extended the company's internal Ruby Selenium wrapper to support more browsers, enabling
+            cross-browser testing.
+          # QA/validation roles only (uncomment to use):
+          # - Helped fully automate the last hybrid manual/automated validation tests.
           - Updated automated tests to create users through a faster setup method, making end-to-end
             runs faster and more reliable.
           - Wrote and rewrote Java integration tests for Spring REST controllers, and used Postman to check
@@ -113,8 +125,9 @@ companies:
             Reviewed failure footage in the in-house test disposition tool and sent work back when tests failed.
           - Trusted as a peer code reviewer by developers before holding a developer title, reviewing front-end,
             back-end, and test code and catching defects by reading code before they reached testing.
-          - Helped convert manual tests into automated scripts that record video evidence for regulated
-            customers, and scripted Jenkins job runs to remove error-prone manual steps.
+          - Helped convert most of the release validation suite from manual tests into automated scripts that
+            record video evidence for regulated customers, and scripted Jenkins job runs to remove error-prone
+            manual steps.
       - title: Patch Steward (concurrent with roles above)
         dates_worked: [2016-11, 2023-02]
         achievements:
@@ -126,7 +139,8 @@ companies:
             back unfinished work, and told teams ahead of time when their changes would miss the cut.
           - Wrote a Python script that scraped SVN and Git commits for defect and story IDs and pulled their
             status from Bugzilla, VersionOne, and later Jira, giving Technical Writing and Validation exact
-            per-branch lists and saving about 5 hours of rework a week.
+            per-branch lists and saving the technical writers a few hours a week of work they would otherwise
+            have done by hand.
   - name: StorageCraft Technologies
     dates_worked: [2012-05, 2016-02]
     description: Software company offering backup and disaster recovery products.
@@ -138,8 +152,13 @@ companies:
           - Built and maintained test lab environments for reproducing defects and finding their root causes.
           - Wrote and ran test plans for new product releases, and did exploratory testing to find hidden defects.
           - Analyzed low-level network traffic to troubleshoot customer issues.
+          # Support-engineering roles only (uncomment to use):
+          # - Built about 80% of my test scenarios from conversations with customers who had filed support
+          #   tickets, finding most of them a satisfying workaround while turning their reports into reliable
+          #   reproduction steps for the defect.
   - name: iTOK Inc.
-    # dates_worked: [2010-09, 2012-05]
+    hidden: true
+    dates_worked: [2010-09, 2012-05]
     description: Managed service provider for home users and small businesses.
     location: Lehi, UT
     website: https://www.bask.com/
@@ -149,7 +168,8 @@ companies:
           - Troubleshot subscribers' computer problems over inbound chat and phone.
           - Became a go-to resource for technical questions and coached newer agents.
   - name: American Fork City Public Library
-    # dates_worked: [2007-09, 2010-09]
+    hidden: true
+    dates_worked: [2007-09, 2010-09]
     description: Public Library serving residents of American Fork City.
     location: American Fork, UT
     website: https://americanfork.gov/203/Library

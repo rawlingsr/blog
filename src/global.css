@@ -174,10 +174,6 @@ ul {
     color-scheme: light;
   }
 
-  .cover-letter {
-    break-after: page;
-  }
-
   .container {
     max-width: inherit !important;
   }
