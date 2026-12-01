@@ -1,12 +1,12 @@
 name: Ryan Rawlings
-target_position: Software Developer
+target_position: Software Engineer
 summary:
-  Software professional with 11+ years, including 7+ years building software for
-  FDA-regulated industries. Experience spans front-end development in React and Angular, test automation in Ruby and
-  Selenium, and 6 years as the primary owner of weekly patch releases across 5
-  release branches.
-  Pursuing a B.S. in Computer Science at WGU and looking for a Software Developer role building reliable,
-  well-tested applications.
+  Software engineer with 11+ years building and testing software, including 7+ years on FDA-regulated
+  quality-management software at MasterControl. Experience spans front-end development in React and Angular, test
+  automation in Ruby, Selenium, and Java, and six years as the primary owner of weekly patch releases across five
+  supported branches.
+  Pursuing a B.S. in Computer Science at WGU (expected 2028) and looking for a Software Engineer role building
+  reliable, well-tested applications.
 schools:
   - name: Western Governors University
     degree: Bachelor of Science, Computer Science
@@ -21,6 +21,7 @@ skills:
       - JavaScript
       - HTML/CSS
       - React
+      - Next.js
       - Angular
       - Node.js
       - Java
@@ -33,15 +34,16 @@ skills:
   - name: Tools & Platforms
     keywords:
       - Git
+      - GitHub
       - Jenkins
       - Gradle
       - Docker
       - Selenium WebDriver
-      - PostgreSQL
+      - npm
       - Postman
+      - PostgreSQL
       - SQL Server
       - Jira
-      - Vercel
       - Linux
       - Windows
   - name: Engineering Practices
@@ -51,7 +53,8 @@ skills:
       - CI/CD
       - Automated Testing
       - Integration Testing
-      - TDD
+      - REST API Testing
+      - Accessibility Testing
       - Code Reviews
       - Debugging
       - Agile Development (SAFe)
@@ -71,87 +74,110 @@ companies:
     dates_worked: [2023-11]
     description: Time away for family responsibilities and a cross-country move, while returning to school full time.
     positions:
-      - title: Full-time Computer Science Student, WGU
+      - title: Computer Science Student
         dates_worked: [2024-05]
         achievements:
           - Built and open-sourced yaml-to-resume, a framework-neutral TypeScript/React package that renders
-            resumes from YAML, and used it for my personal site (Next.js, Vitest).
+            resumes from YAML, with build-time validation, Vitest tests, and semver releases, and used it on a
+            personal site.
+          - "Built a personal site in Next.js and TypeScript, then used Claude Code to extend and harden it on
+            Next.js 16 and React 19: server-only rendering, security headers (CSP, frame and referrer policies),
+            type-checked Markdown front-matter, and Vitest tests that run in a non-UTC time zone to catch date
+            bugs."
   - name: MasterControl Inc.
     dates_worked: [2016-06, 2023-11]
-    description: Builds quality-management software for highly regulated industries like pharmaceutical
-      companies and medical device manufacturers. Engineers with development and QA titles alike wrote
-      production code and automated tests.
+    description: Builds quality management (QMS) software for life sciences companies, including pharmaceutical
+      and medical device manufacturers.
     location: Salt Lake City, UT
     website: https://www.mastercontrol.com/
     positions:
       - title: Software Quality Engineer II
         dates_worked: [2021-03, 2023-11]
+        description: Moved in a reorg to a team that needed more test-automation depth; on these teams, developers
+          and QA engineers both owned coding and testing.
         achievements:
-          - When a change to how Google distributes ChromeDriver broke the main product's UI tests for
-            automation engineers across several teams, fixed the test framework mid-sprint. By the time the
-            department was discussing the outage, the fix was merged and teams only needed to pull it.
-          - Resolved security-scan findings in the React front end by upgrading dozens of badly outdated npm
-            dependencies and fixing everything the upgrades broke. Converted class components to function
-            components with hooks and helped plan the path to fully current versions; pages loaded noticeably faster.
-          - Took the lead, working with two junior software engineers, on bug fixes and features in the
-            product's React components, including the user picker and the route builder, covered by
-            automated Selenium tests.
-          - Mentored 4+ junior software and quality engineers, which sped up their onboarding, and
-            pair-programmed with offshore contractors joining the team.
+          - When Google moved ChromeDriver downloads to Chrome for Testing and local UI test runs for the main
+            product broke across several teams, fixed the test framework mid-sprint. By the time the department
+            was discussing the outage, the fix was merged and teams only needed to pull it.
+          - Resolved dependency vulnerabilities (CVEs) flagged by security scans in the React front end by
+            upgrading dozens of outdated npm packages, dropping abandoned ones, and fixing what the upgrades
+            broke. Converted class components to function components with hooks, replaced embedded jQuery, and
+            removed client-side processing whose results were never used, which sped up page loads.
+          - Fixed bugs in and maintained the shared Gradle template that every new Java project started from,
+            and wrote notes for teams integrating its changes into their repos.
+          - Mentored 4+ junior software and quality engineers, and pair-programmed with offshore contractors
+            joining the team.
       - title: Software Engineer II
         dates_worked: [2019-01, 2021-03]
+        description: Developer on a team of QA engineers and developers within Technical Support that handled
+          urgent customer issues escalated by support.
         achievements:
-          - On a team that triaged urgent customer issues escalated by tech support, found workarounds to get
-            customers unstuck, then reproduced, debugged, and fixed the defects and merged the fixes into every
-            affected branch.
+          - Found workarounds to get customers unstuck, then reproduced, debugged, and fixed the defects and
+            merged the fixes into every affected branch.
           - Extended the company's internal Ruby Selenium wrapper to support more browsers, enabling
             cross-browser testing.
-          # QA/validation roles only (uncomment to use):
-          # - Helped fully automate the last hybrid manual/automated validation tests.
-          - Updated automated tests to create users through a faster setup method, making end-to-end
-            runs faster and more reliable.
-          - Wrote and rewrote Java integration tests for Spring REST controllers, and used Postman to check
-            API response shapes.
+          - Helped fully automate the last hybrid manual/automated validation tests.
+          - Moved test setup for extra users from the UI to an API call, making end-to-end runs faster and
+            removing a common source of flaky failures.
+          - "Wrote new Java integration tests for Spring REST controllers and reworked existing ones: fixed tests
+            that short-circuited and couldn't fail, tightened loose assertions, and refactored hard-to-read ones.
+            Used Postman to check API response shapes."
           - Wrote down undocumented team knowledge as onboarding guides for new hires and process docs
             for existing team members.
       - title: Software Quality Engineer I
         dates_worked: [2016-06, 2019-01]
+        description: Started as a tester on MasterControl's main product, verifying fixes and features.
         achievements:
-          - Built an Oracle 11 test environment on my own initiative and found a new Java feature failed on it.
-            Made the case for dropping Oracle to close the gap between dev and customer environments; it was
-            removed in the next release, and I tested the removal.
-          - Verified defect fixes with targeted end-to-end regression runs, choosing tests that exercised the
-            same fields and pages as the change and setting the branch, suite version, and test runners.
-            Reviewed failure footage in the in-house test disposition tool and sent work back when tests failed.
+          - Took the initiative to build an Oracle 11g test environment and found a new Java feature failed on
+            it. Made the case for dropping Oracle support to close the gap between dev and customer environments,
+            and tested its removal in the next release.
+          - Verified defect fixes by writing new tests and running targeted end-to-end regression runs on the
+            changed fields and pages; reviewed test-run recordings and sent the defect back when a fix failed.
           - Trusted as a peer code reviewer by developers before holding a developer title, reviewing front-end,
             back-end, and test code and catching defects by reading code before they reached testing.
           - Helped convert most of the release validation suite from manual tests into automated scripts that
-            record video evidence for regulated customers, and scripted Jenkins job runs to remove error-prone
-            manual steps.
-      - title: Patch Steward (concurrent with roles above)
+            record video evidence for regulated customers.
+      - title: Patch Steward (release management, concurrent with roles above)
         dates_worked: [2016-11, 2023-02]
+        description: One of the duties on the department's duty roster, held for about six years.
         achievements:
-          - Owned weekly patch releases across five supported branches. Reviewed commits and commit messages
-            myself to confirm every fix reached every affected branch, and when something looked off, confirmed
-            with teams that they had tested on each branch they pushed to. Tested in-branch patch upgrades, and
-            built throwaway test sites to check the upgrade paths most likely to break.
-          - Prevented partial fixes from shipping by merging multi-commit changes all-or-nothing and holding
-            back unfinished work, and told teams ahead of time when their changes would miss the cut.
+          - Owned weekly patch releases across five supported branches. Reviewed commits and commit messages to
+            confirm every fix reached every affected branch, and when something looked off, confirmed with teams
+            that they had tested on each branch they pushed to.
+          - Tested in-branch patch upgrades, and a few times a year built throwaway test sites to check the
+            upgrade paths most likely to break.
+          - "Turned hand-applied hold-back rules into documented rules and encoded them in the patch script, which
+            automatically flagged blocked commits: fixes missing from an affected upgrade branch, or later work
+            built on an unfinished defect. Merged multi-commit changes all-or-nothing and told teams ahead of time
+            when their changes would miss the cut."
+          - Scripted a weekly batch of five parameterized Jenkins builds, each with about eight interdependent
+            parameters, eliminating the typos and mismatches that caused failed builds and bad artifacts.
           - Wrote a Python script that scraped SVN and Git commits for defect and story IDs and pulled their
             status from Bugzilla, VersionOne, and later Jira, giving Technical Writing and Validation exact
             per-branch lists and saving the technical writers a few hours a week of work they would otherwise
-            have done by hand.
+            have done by hand. Also ran it against major-release branches to catch the same gaps.
   - name: StorageCraft Technologies
     dates_worked: [2012-05, 2016-02]
     description: Software company offering backup and disaster recovery products.
     location: Draper, UT
     website: https://www.storagecraft.com/
     positions:
-      - title: QA Specialist in Technical Support
+      - title: QA Specialist (titled Technical Support Specialist)
+        description: Tested new releases, worked customer tickets and escalations, and turned customer-reported
+          problems into reproducible defects.
         achievements:
-          - Built and maintained test lab environments for reproducing defects and finding their root causes.
-          - Wrote and ran test plans for new product releases, and did exploratory testing to find hidden defects.
-          - Analyzed low-level network traffic to troubleshoot customer issues.
+          - For a major release that added Linux support, prepared documentation, trained other technicians on
+            Linux and on the new product, set up test infrastructure, and gave developers feedback on product
+            changes such as a new logging system.
+          - "Traced a misleading \"can't reach the server\" error to mismatched timeouts: the backup agent waited
+            longer for a remote server than the user interface waited for the agent. Followed the case from the
+            first customer report to the fix in the product."
+          - Built and maintained virtualized test environments matched to customer setups, for reproducing
+            defects and finding their root causes.
+          - Wrote manual test cases for new releases, and found and reported defects before and after release
+            through exploratory testing, with and without customer reports.
+          - Used Wireshark to trace our software's network traffic when connections failed, often showing
+            customers that the cause was in their own network configuration.
           # Support-engineering roles only (uncomment to use):
           # - Built about 80% of my test scenarios from conversations with customers who had filed support
           #   tickets, finding most of them a satisfying workaround while turning their reports into reliable
