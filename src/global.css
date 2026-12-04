@@ -194,6 +194,13 @@ ul {
     margin: 0;
   }
 
+  /* The screen layout's flex column with min-height: 100vh (sticky footer) makes Firefox add a
+     blank last page when the content nearly fills a page. Print doesn't need it. */
+  body {
+    display: block;
+    min-height: 0;
+  }
+
   /* Keep /resume to two printed pages: resume-sized text, tighter vertical rhythm,
      and fixed margins so the page count doesn't depend on the browser's print dialog. */
   @page {
