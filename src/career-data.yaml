@@ -129,12 +129,15 @@ companies:
         description: Started as a tester on MasterControl's main product, verifying fixes and features.
         achievements:
           - Took the initiative to build an Oracle 11g test environment and found a new Java feature failed on
-            it. Made the case for dropping Oracle support to close the gap between dev and customer environments,
-            and tested its removal in the next release.
+            it. Made the case for dropping Oracle support to close the gap between dev and customer environments.
+            The feature shipped cloud-only; later I tested Oracle's removal and eventually removed the leftover
+            Oracle code myself.
           - Verified defect fixes by writing new tests and running targeted end-to-end regression runs on the
             changed fields and pages; reviewed test-run recordings and sent the defect back when a fix failed.
           - Trusted as a peer code reviewer by developers before holding a developer title, reviewing front-end,
             back-end, and test code and catching defects by reading code before they reached testing.
+          - Debugged and fixed SQL queries built in the legacy ColdFusion code, tracing data across sometimes
+            dozens of tables.
           - Helped convert most of the release validation suite from manual tests into automated scripts that
             record video evidence for regulated customers.
       - title: Patch Steward (release management, concurrent with roles above)
