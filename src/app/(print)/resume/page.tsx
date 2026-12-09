@@ -66,6 +66,7 @@ export default async function ResumePage() {
             resume={resume}
             sections={["intro", "skills", "experience", "education", "certifications"]}
             introHeadingClassName="intro-heading"
+            separator=", "
           />
         </div>
       </main>
