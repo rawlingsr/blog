@@ -47,8 +47,6 @@ src/
     career-data.ts          # getResume() (validated ResumeData, used by pages), getData() (raw merged YAML); re-exports the getters/types
     posts.ts                # loads Markdown posts with front-matter
     cover-letter.ts         # getCoverLetter(): private/cover-letter.md or null
-  dev/                      # dev-only content reload (see Conventions)
-  instrumentation.ts        # starts the dev content watcher
   career-data.yaml          # resume source of truth (committed)
   career-data.override.example.yaml
   posts/*.md                # blog posts; the filename is the slug
@@ -104,7 +102,6 @@ There's no `script-src` on purpose: Next's inline RSC scripts would need a per-r
 
 - Everything renders on the server: no `"use client"` components, no API routes, and no Server Actions. Components are a mix of sync and async server components. Don't add `"use server"` to data helpers like `src/utils/posts.ts`, because that would turn them into publicly callable endpoints.
 - The one piece of client JS is the three-way theme toggle in `src/components/theme-toggle.tsx`. Each click cycles system → light → dark, and the button's icon shows the current mode. `<ThemeScript>` is an inline `<script>` in the root layout's `<head>`. Before paint it applies the saved choice (`localStorage.theme`, `light` or `dark`) as `data-theme` on `<html>`, and it handles clicks on the server-rendered `.theme-toggle` button in the header through a delegated document listener. `global.css` maps `data-theme` to `color-scheme`, so any color written with `light-dark()` follows it. System mode is no `data-theme` and nothing saved, so the site follows `prefers-color-scheme`. `<html>` has `suppressHydrationWarning` because of that attribute.
-- **Content reload (dev only).** Next's dev server watches only files in the module graph, and content is read with `fs`, so `src/instrumentation.ts` starts `src/dev/content-reload.ts` under `next dev`. It watches `src/career-data*.yaml`, `private/cover-letter.md`, and `src/posts/*.md`, and serves Server-Sent Events on port 3099 (`CONTENT_RELOAD_PORT` overrides it). `<ContentReloadScript>` in the root layout's `<head>` listens and calls `location.reload()`. Both are no-ops outside development, so production HTML has no such script. If the port is taken, the watcher logs a warning and stays off. Next 16 refuses a second `next dev` in the same folder, so to test alongside a running server, copy the project elsewhere.
 - Styling is plain global CSS with class names. No CSS modules and no Tailwind. `src/app/layout.tsx` imports `yaml-to-resume/styles.css` before `global.css` so site rules can override the package's.
 - `yaml-to-resume` must stay framework-neutral (no `next/*` imports, nothing site-specific such as paths, branding, or FontAwesome). Site-specific code stays in `src/` and goes in through props (`logo`, `renderIcon`, `className`). Its components only use class names that start with `resume-`.
 - `.idea/` is committed because the author uses JetBrains IDEs.
