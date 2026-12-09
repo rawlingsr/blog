@@ -2,11 +2,10 @@ name: Ryan Rawlings
 target_position: Software Engineer
 summary:
   Software engineer with 11+ years building and testing software, including 7+ years on FDA-regulated
-  quality-management software at MasterControl. Experience spans front-end development in React and Angular, test
-  automation in Ruby, Selenium, and Java, and six years as the primary owner of weekly patch releases across five
-  supported branches.
-  Pursuing a B.S. in Computer Science at WGU (expected 2028) and looking for a Software Engineer role building
-  reliable, well-tested applications.
+  quality-management software at MasterControl. Experience spans front-end development in React and Angular,
+  debugging legacy server-side code and the SQL queries it built, test automation in Ruby, Selenium, and Java, and
+  six years as the primary owner of weekly patch releases across five supported branches. Pursuing a B.S. in
+  Computer Science at WGU (expected 2028).
 schools:
   - name: Western Governors University
     degree: Bachelor of Science, Computer Science
@@ -72,7 +71,8 @@ certifications:
 companies:
   - name: Career Break
     dates_worked: [2023-11]
-    description: Time away for family responsibilities and a cross-country move, while returning to school full time.
+    description: Time away for family responsibilities and a cross-country move, while studying full time for my first
+      degree, a B.S. in Computer Science.
     positions:
       - title: Computer Science Student
         dates_worked: [2024-05]
@@ -116,7 +116,8 @@ companies:
             merged the fixes into every affected branch.
           - Extended the company's internal Ruby Selenium wrapper to support more browsers, enabling
             cross-browser testing.
-          - Helped fully automate the last hybrid manual/automated validation tests.
+          - Helped finish automating the release validation suite, converting the last tests that still needed
+            manual steps.
           - Moved test setup for extra users from the UI to an API call, making end-to-end runs faster and
             removing a common source of flaky failures.
           - "Wrote new Java integration tests for Spring REST controllers and reworked existing ones: fixed tests
@@ -142,23 +143,22 @@ companies:
             record video evidence for regulated customers.
       - title: Patch Steward (release management, concurrent with roles above)
         dates_worked: [2016-11, 2023-02]
-        description: One of the duties on the department's duty roster, held for about six years.
+        description: A department-wide release duty, covering every team's changes, that I held for about six years.
         achievements:
           - Owned weekly patch releases across five supported branches. Reviewed commits and commit messages to
             confirm every fix reached every affected branch, and when something looked off, confirmed with teams
             that they had tested on each branch they pushed to.
           - Tested in-branch patch upgrades, and a few times a year built throwaway test sites to check the
             upgrade paths most likely to break.
-          - "Turned hand-applied hold-back rules into documented rules and encoded them in the patch script, which
-            automatically flagged blocked commits: fixes missing from an affected upgrade branch, or later work
-            built on an unfinished defect. Merged multi-commit changes all-or-nothing and told teams ahead of time
-            when their changes would miss the cut."
+          - "Turned unwritten rules for holding work out of a patch into documented rules, and encoded them in the
+            patch script so it flagged blocked commits automatically: fixes missing from an affected upgrade branch, or
+            work committed after an earlier change that was still in testing or needed rework. Merged multi-commit
+            changes all-or-nothing and warned teams ahead of time when their changes would miss the cut."
           - Scripted a weekly batch of five parameterized Jenkins builds, each with about eight interdependent
             parameters, eliminating the typos and mismatches that caused failed builds and bad artifacts.
-          - Wrote a Python script that scraped SVN and Git commits for defect and story IDs and pulled their
-            status from Bugzilla, VersionOne, and later Jira, giving Technical Writing and Validation exact
-            per-branch lists and saving the technical writers a few hours a week of work they would otherwise
-            have done by hand. Also ran it against major-release branches to catch the same gaps.
+          - Wrote a Python script that matched commits to their defects and stories in our trackers (eventually
+            Jira), giving Technical Writing and Validation exact per-branch lists and saving the technical writers
+            a few hours a week of manual work. Also ran it against major-release branches to catch the same gaps.
   - name: StorageCraft Technologies
     dates_worked: [2012-05, 2016-02]
     description: Software company offering backup and disaster recovery products.

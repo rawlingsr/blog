@@ -35,6 +35,8 @@ export default async function ResumePage() {
     </div>
   );
 
+  // Link the name to the live site, not "/": this page is printed to PDF from a local dev server,
+  // where a relative link becomes http://localhost:3000/ in the PDF.
   const resumeHeader = (
     <div className="container">
       <ResumeHeader
@@ -42,6 +44,7 @@ export default async function ResumePage() {
         target_position={resume.target_position}
         contact_info={resume.contact_info}
         logo={logo}
+        homeHref="https://ryan-rawlings.com/"
         renderIcon={fontAwesomeContactIcon(1)}
       />
     </div>
