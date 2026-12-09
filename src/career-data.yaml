@@ -14,50 +14,52 @@ schools:
     graduation_date: 2028-04
     still_attending: true
 skills:
-  - name: Languages & Frameworks
+  - name: Languages
     keywords:
       - TypeScript
       - JavaScript
+      - Java
+      - Python
+      - Ruby
+      # - ColdFusion  # legacy-stack roles only (uncomment to use)
+      - SQL
+      - Bash
       - HTML/CSS
+      # - Rust  # only if you can discuss it in an interview (uncomment to use)
+  - name: Frameworks
+    keywords:
       - React
       - Next.js
       - Angular
       - Node.js
-      - Java
-      - Python
-      - Bash
-      - Ruby
-      # - ColdFusion  # legacy-stack roles only (uncomment to use)
-      - SQL
-      # - Rust  # only if you can discuss it in an interview (uncomment to use)
-  - name: Tools & Platforms
+  - name: Testing
+    keywords:
+      - Selenium WebDriver
+      - Postman
+      - Automated Testing
+      - Integration Testing
+      - REST API Testing
+      - Accessibility Testing
+  - name: Databases
+    keywords:
+      - PostgreSQL
+      - SQL Server
+  - name: DevOps & Tools
     keywords:
       - Git
       - GitHub
       - Jenkins
       - Gradle
       - Docker
-      - Selenium WebDriver
       - npm
-      - Postman
-      - PostgreSQL
-      - SQL Server
       - Jira
       - Linux
-      - Windows
-  - name: Engineering Practices
+  - name: Practices
     keywords:
       - Release Management
       - Branching & Merge Strategy
       - CI/CD
-      - Automated Testing
-      - Integration Testing
-      - REST API Testing
-      - Accessibility Testing
-      - Code Reviews
-      - Debugging
       - Agile Development (SAFe)
-      - Technical Documentation
       - Regulatory Compliance (FDA/GxP)
 certifications:
   - name: ISTQB Certified Tester Foundation Level
